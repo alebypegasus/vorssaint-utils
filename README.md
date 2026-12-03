@@ -9,7 +9,7 @@
 
 <p align="center">
   One menu bar icon doing the job of a dozen paid Mac apps.<br>
-  <strong>Native Universal 2 (Apple Silicon &amp; Intel x86_64)</strong> · Fork maintained by <a href="https://github.com/alebypegasus">@alebypegasus</a>.<br>
+  <strong>Native Universal 2 (Apple Silicon &amp; Intel x86_64)</strong> · Fork maintained by <a href="https://github.com/aleramosdev">@aleramosdev</a>.<br>
   Free, open source, and everything runs locally on your Mac.
 </p>
 
@@ -19,14 +19,14 @@
   <a href="#everything-it-does">Features</a> ·
   <a href="#private-by-default">Privacy</a> ·
   <a href="CHANGELOG.md">Changelog</a> ·
-  <a href="https://github.com/alebypegasus/vorssaint-utils-intel/releases">Releases</a>
+  <a href="https://github.com/aleramosdev/vorssaint-utils-intel/releases">Releases</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/alebypegasus/vorssaint-utils-intel/releases"><img src="https://img.shields.io/github/v/release/alebypegasus/vorssaint-utils-intel?label=release&color=4c8dff" alt="Latest release"></a>
-  <a href="https://github.com/alebypegasus/vorssaint-utils-intel/releases"><img src="https://img.shields.io/github/downloads/alebypegasus/vorssaint-utils-intel/total?color=4c8dff" alt="Downloads"></a>
-  <a href="https://github.com/alebypegasus/vorssaint-utils-intel/actions/workflows/ci.yml"><img src="https://github.com/alebypegasus/vorssaint-utils-intel/actions/workflows/ci.yml/badge.svg?branch=main&event=push" alt="CI status"></a>
-  <a href="https://github.com/alebypegasus/vorssaint-utils-intel/actions/workflows/auto-upstream-sync-and-release.yml"><img src="https://github.com/alebypegasus/vorssaint-utils-intel/actions/workflows/auto-upstream-sync-and-release.yml/badge.svg?branch=main" alt="Upstream Sync & Release"></a>
+  <a href="https://github.com/aleramosdev/vorssaint-utils-intel/releases"><img src="https://img.shields.io/github/v/release/aleramosdev/vorssaint-utils-intel?label=release&color=4c8dff" alt="Latest release"></a>
+  <a href="https://github.com/aleramosdev/vorssaint-utils-intel/releases"><img src="https://img.shields.io/github/downloads/aleramosdev/vorssaint-utils-intel/total?color=4c8dff" alt="Downloads"></a>
+  <a href="https://github.com/aleramosdev/vorssaint-utils-intel/actions/workflows/ci.yml"><img src="https://github.com/aleramosdev/vorssaint-utils-intel/actions/workflows/ci.yml/badge.svg?branch=main&event=push" alt="CI status"></a>
+  <a href="https://github.com/aleramosdev/vorssaint-utils-intel/actions/workflows/auto-upstream-sync-and-release.yml"><img src="https://github.com/aleramosdev/vorssaint-utils-intel/actions/workflows/auto-upstream-sync-and-release.yml/badge.svg?branch=main" alt="Upstream Sync & Release"></a>
   <a href="#what-you-need"><img src="https://img.shields.io/badge/macOS-14%2B%20Universal%20(Apple%20Silicon%20%26%20Intel)-black" alt="macOS 14 and newer, Apple Silicon & Intel"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue" alt="License GPL 3.0 or later"></a>
 </p>
@@ -43,7 +43,7 @@
 > - **Intel Homebrew Protection & Permission-Safe Installer:** Automatically skips Homebrew formulae blocked by outdated Intel macOS Xcode toolchains, shows Recommended/Optional update badges, and ships `Tools/install.sh --stable-signing` to preserve macOS Accessibility and Screen Recording grants across updates.
 > - **Dynamic Island & Community Polish:** Camera/microphone privacy dots, Quiet Hours for passive notices, local Claude Code live hooks (sessions, tool approvals, plan reviews & questions on `127.0.0.1:47615`), 1–95% typeable Keep Awake battery limit, smooth in-place Audio Priority drag reordering, Window Edge Snap cancellation hardening, and an opt-out toggle for post-update support popups.
 > - **HDR Headroom & Display Controls:** Support for external displays and Hackintosh video setups.
-> - **Automated In-App Updates & CI/CD:** The built-in updater points to `alebypegasus/vorssaint-utils-intel`, backed by dual-toolchain macOS CI (`macos-15` Swift 6.0.3 + `macos-26` Universal 2) and automated upstream sync releases.
+> - **Automated In-App Updates & CI/CD:** The built-in updater points to `aleramosdev/vorssaint-utils-intel`, backed by dual-toolchain macOS CI (`macos-15` Swift 6.0.3 + `macos-26` Universal 2) and automated upstream sync releases.
 >
 > All credit for original product design and features goes to the upstream [Vorssaint](https://github.com/vorssaint/vorssaint-utils) team.
 
@@ -188,7 +188,7 @@ Reorder or hide panel sections, choose a compact layout, and export settings to 
 
 ## Install
 
-Grab the Universal DMG from the [Releases Page](https://github.com/alebypegasus/vorssaint-utils-intel/releases):
+Grab the Universal DMG from the [Releases Page](https://github.com/aleramosdev/vorssaint-utils-intel/releases):
 
 1. Download `Vorssaint-<version>.dmg` (and optionally verify with `shasum -a 256 -c Vorssaint-<version>.dmg.sha256`).
 2. Open the disk image and drag **Vorssaint** into your **Applications** folder.
@@ -208,7 +208,7 @@ Grab the Universal DMG from the [Releases Page](https://github.com/alebypegasus/
 ### Build it yourself
 
 ```sh
-git clone https://github.com/alebypegasus/vorssaint-utils-intel.git
+git clone https://github.com/aleramosdev/vorssaint-utils-intel.git
 cd vorssaint-utils-intel
 ./build.sh                  # builds Universal 2 (Apple Silicon & Intel)
 ./build.sh --dev --install  # or build, install and launch developer variant
